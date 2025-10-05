@@ -1,0 +1,545 @@
+{
+  "location": [
+    {
+      "_id": "1",
+      "state_id": 1,
+      "state": "Delhi",
+      "id": "ab91"
+    },
+    {
+      "_id": "2",
+      "state_id": 2,
+      "state": "Mumbai",
+      "id": "e1ca"
+    },
+    {
+      "_id": "3",
+      "state_id": 3,
+      "state": "Pune",
+      "id": "a3e1"
+    },
+    {
+      "_id": "4",
+      "state_id": 4,
+      "state": "Bangalore",
+      "id": "836d"
+    },
+    {
+      "_id": "5",
+      "state_id": 5,
+      "state": "Hyderabad",
+      "id": "4879"
+    },
+    {
+      "_id": "6",
+      "state_id": 6,
+      "state": "Chennai",
+      "id": "3057"
+    },
+    {
+      "_id": "7",
+      "state_id": 7,
+      "state": "Kolkata",
+      "id": "7827"
+    }
+  ],
+  "quickSearch": [
+    {
+      "mealtype_id": 1,
+      "mealtype": "Breakfast",
+      "content": "Start your day with a healthy breakfast",
+      "meal_image": "https://i.ibb.co/FVhSTWK/breakfast.jpg",
+      "id": "46d2"
+    },
+    {
+      "mealtype_id": 2,
+      "mealtype": "Lunch",
+      "content": "Tasty lunch options for every mood",
+      "meal_image": "https://i.ibb.co/8rPxkWP/Lunch.jpg",
+      "id": "dde9"
+    },
+    {
+      "mealtype_id": 3,
+      "mealtype": "Dinner",
+      "content": "Delicious dinners to end your day",
+      "meal_image": "https://i.ibb.co/XjzPqYv/dinner.jpg",
+      "id": "9ec7"
+    },
+    {
+      "mealtype_id": 4,
+      "mealtype": "Snacks",
+      "content": "Quick bites and snacks anytime",
+      "meal_image": "/images/snacks.jpg",
+      "id": "461f"
+    },
+    {
+      "mealtype_id": 5,
+      "mealtype": "Drinks",
+      "content": "Refreshing drinks and beverages",
+      "meal_image":"/images/drinks.jpg",
+      "id": "ce6f"
+    },
+    {
+      "mealtype_id": 6,
+      "mealtype": "Nightlife",
+      "content": "Explore best places for nightlife",
+      "meal_image": "/images/download.jpg",
+      "id": "e990"
+    }
+  ],
+  "cuisines": [
+    {
+      "cuisine_id": 1,
+      "cuisine_name": "North Indian",
+      "id": "72a3"
+    },
+    {
+      "cuisine_id": 2,
+      "cuisine_name": "Mughlai",
+      "id": "a6a4"
+    },
+    {
+      "cuisine_id": 3,
+      "cuisine_name": "South Indian",
+      "id": "cc2f"
+    },
+    {
+      "cuisine_id": 4,
+      "cuisine_name": "Chinese",
+      "id": "32ed"
+    },
+    {
+      "cuisine_id": 5,
+      "cuisine_name": "Punjabi",
+      "id": "e297"
+    },
+    {
+      "cuisine_id": 6,
+      "cuisines_name": "Tandoor",
+      "id": "90c5"
+    },
+    {
+      "cuisine_id": 7,
+      "cuisines_name": "Street Food",
+      "id": "fc21"
+    },
+    {
+      "cuisine_id": 8,
+      "cuisines_name": "Chettinad",
+      "id": "17b3"
+    },
+    {
+      "cuisine_id": 9,
+      "cuisines_name": "Continental",
+      "id": "c809"
+    }
+  ],
+  "restaurants": [
+    {
+      "restaurants_id": 101,
+      "name": "Delhi Darbar",
+      "state_id": 1,
+      "mealTypes": [
+        {
+          "mealtype_id": 1,
+          "mealtype_name": "Breakfast"
+        },
+        {
+          "mealtype_id": 3,
+          "mealtype_name": "Dinner"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 1,
+          "cuisines_name": "North Indian"
+        },
+        {
+          "cuisine_id": 2,
+          "cuisines_name": "Mughlai"
+        }
+      ],
+      "address": "Connaught Place, Delhi",
+      "restaurant_thumb": "http://localhost:3000/images/Breakfast.jpeg",
+      "rating": 4.3,
+      "cost": 250,
+      "id": "5e4b"
+    },
+    {
+      "restaurants_id": 102,
+      "name": "Mumbai Masala",
+      "state_id": 2,
+      "mealTypes": [
+        {
+          "mealtype_id": 2,
+          "mealtype_name": "Lunch"
+        },
+        {
+          "mealtype_id": 3,
+          "mealtype_name": "Dinner"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 1,
+          "cuisines_name": "North Indian"
+        },
+        {
+          "cuisine_id": 4,
+          "cuisines_name": "Chinese"
+        }
+      ],
+      "address": "Marine Drive, Mumbai",
+      "restaurant_thumb": "https://i.ibb.co/8rPxkWP/Lunch.jpg",
+      "rating": 4.5,
+      "cost": 300,
+      "id": "1ca8"
+    },
+    {
+      "restaurants_id": 103,
+      "name": "Pune Spice",
+      "state_id": 3,
+      "mealTypes": [
+        {
+          "mealtype_id": 3,
+          "mealtype_name": "Dinner"
+        },
+        {
+          "mealtype_id": 2,
+          "mealtype_name": "Lunch"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 5,
+          "cuisines_name": "Punjabi"
+        },
+        {
+          "cuisine_id": 6,
+          "cuisines_name": "Tandoor"
+        }
+      ],
+      "address": "FC Road, Pune",
+      "restaurant_thumb": "https://i.ibb.co/XjzPqYv/dinner.jpg",
+      "rating": 4.2,
+      "cost": 270,
+      "id": "acdf"
+    },
+    {
+      "restaurants_id": 104,
+      "name": "Bangalore Biryani",
+      "state_id": 4,
+      "mealTypes": [
+        {
+          "mealtype_id": 2,
+          "mealtype_name": "Lunch"
+        },
+        {
+          "mealtype_id": 3,
+          "mealtype_name": "Dinner"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 3,
+          "cuisines_name": "South Indian"
+        },
+        {
+          "cuisine_id": 4,
+          "cuisines_name": "Chinese"
+        }
+      ],
+      "address": "MG Road, Bangalore",
+      "restaurant_thumb": "http://localhost:3000/images/chicken_biryani.jpeg",
+      "rating": 4.6,
+      "cost": 320,
+      "id": "1cae"
+    },
+    {
+      "restaurants_id": 105,
+      "name": "Hyderabad House",
+      "state_id": 5,
+      "mealTypes": [
+        {
+          "mealtype_id": 3,
+          "mealtype_name": "Dinner"
+        },
+        {
+          "mealtype_id": 2,
+          "mealtype_name": "Lunch"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 3,
+          "cuisines_name": "South Indian"
+        },
+        {
+          "cuisine_id": 2,
+          "cuisines_name": "Mughlai"
+        }
+      ],
+      "address": "Charminar, Hyderabad",
+      "restaurant_thumb": "https://i.ibb.co/XjzPqYv/dinner.jpg",
+      "rating": 4.8,
+      "cost": 350,
+      "id": "a9db"
+    },
+    {
+      "restaurants_id": 106,
+      "name": "Chennai Chettinad",
+      "state_id": 6,
+      "mealTypes": [
+        {
+          "mealtype_id": 1,
+          "mealtype_name": "Breakfast"
+        },
+        {
+          "mealtype_id": 2,
+          "mealtype_name": "Lunch"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 3,
+          "cuisines_name": "South Indian"
+        },
+        {
+          "cuisine_id": 8,
+          "cuisines_name": "Chettinad"
+        }
+      ],
+      "address": "T Nagar, Chennai",
+      "restaurant_thumb": "http://localhost:3000/images/Breakfast1.jpeg",
+      "rating": 4.1,
+      "cost": 220,
+      "id": "e8a9"
+    },
+    {
+      "restaurants_id": 107,
+      "name": "Kolkata Kitchen",
+      "state_id": 7,
+      "mealTypes": [
+        {
+          "mealtype_id": 4,
+          "mealtype_name": "Snacks"
+        },
+        {
+          "mealtype_id": 3,
+          "mealtype_name": "Dinner"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 7,
+          "cuisines_name": "Street Food"
+        },
+        {
+          "cuisine_id": 4,
+          "cuisines_name": "Chinese"
+        }
+      ],
+      "address": "Park Street, Kolkata",
+      "restaurant_thumb": "/images/snacks.jpg",
+      "rating": 4.4,
+      "cost": 200,
+      "id": "399e"
+    },
+    {
+      "restaurants_id": 108,
+      "name": "Delhi Chatori Gali",
+      "state_id": 1,
+      "mealTypes": [
+        {
+          "mealtype_id": 4,
+          "mealtype_name": "Snacks"
+        },
+        {
+          "mealtype_id": 1,
+          "mealtype_name": "Breakfast"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 7,
+          "cuisines_name": "Street Food"
+        },
+        {
+          "cuisine_id": 1,
+          "cuisines_name": "North Indian"
+        }
+      ],
+      "address": "Chandni Chowk, Delhi",
+      "restaurant_thumb": "/images/snackss.png",
+      "rating": 4,
+      "cost": 180,
+      "id": "b708"
+    },
+    {
+      "restaurants_id": 109,
+      "name": "Mumbai Nightlife Hub",
+      "state_id": 2,
+      "mealTypes": [
+        {
+          "mealtype_id": 6,
+          "mealtype_name": "Nightlife"
+        },
+        {
+          "mealtype_id": 5,
+          "mealtype_name": "Drinks"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 9,
+          "cuisines_name": "Continental"
+        },
+        {
+          "cuisine_id": 4,
+          "cuisines_name": "Chinese"
+        }
+      ],
+      "address": "Bandra, Mumbai",
+      "restaurant_thumb": "/images/download.jpg",
+      "rating": 4.7,
+      "cost": 500,
+      "id": "a8bd"
+    },
+    {
+      "restaurants_id": 110,
+      "name": "Pune Café Latte",
+      "state_id": 3,
+      "mealTypes": [
+        {
+          "mealtype_id": 5,
+          "mealtype_name": "Drinks"
+        },
+        {
+          "mealtype_id": 4,
+          "mealtype_name": "Snacks"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 9,
+          "cuisines_name": "Continental"
+        },
+        {
+          "cuisine_id": 7,
+          "cuisines_name": "Street Food"
+        }
+      ],
+      "address": "Koregaon Park, Pune",
+      "restaurant_thumb": "/images/Pune_Cafe.jpeg",
+      "rating": 4.3,
+      "cost": 150,
+      "id": "1b16"
+    },
+    {
+      "restaurants_id": 111,
+      "name": "Bangalore Brew House",
+      "state_id": 4,
+      "mealTypes": [
+        {
+          "mealtype_id": 5,
+          "mealtype_name": "Drinks"
+        },
+        {
+          "mealtype_id": 6,
+          "mealtype_name": "Nightlife"
+        }
+      ],
+      "cuisines": [
+        {
+          "cuisine_id": 9,
+          "cuisines_name": "Continental"
+        },
+        {
+          "cuisine_id": 4,
+          "cuisines_name": "Chinese"
+        }
+      ],
+      "address": "Indiranagar, Bangalore",
+      "restaurant_thumb": "https://i.ibb.co/YR0S6fV/drinks.jpg",
+      "rating": 4.6,
+      "cost": 280,
+      "id": "f6e3"
+    }
+  ],
+  "menu": [
+    {
+      "menu_id": 1,
+      "restaurant_id": 101,
+      "menu_name": "Paneer Butter Masala",
+      "menu_image": "http://localhost:3000/images/paneer-butter-masala.jpg",
+      "menu_type": "Vegetarian",
+      "menu_price": 250,
+      "id": "6e8a"
+    },
+    {
+      "menu_id": 2,
+      "restaurant_id": 101,
+      "menu_name": "Chicken Biryani",
+      "menu_image": "http://localhost:3000/images/chicken_biryani.jpeg",
+      "menu_type": "Non-Veg",
+      "menu_price": 300,
+      "id": "5a3a"
+    },
+    {
+      "menu_id": 3,
+      "restaurant_id": 102,
+      "menu_name": "Veg Sandwich",
+      "menu_image": "http://localhost:3000/images/veg_sandwich.jpeg",
+      "menu_type": "Vegetarian",
+      "menu_price": 120,
+      "id": "e31f"
+    },
+    {
+      "menu_id": 4,
+      "restaurant_id": 102,
+      "menu_name": "Grilled Chicken",
+      "menu_image": "http://localhost:3000/images/Grilled Chicken.jpeg",
+      "menu_type": "Non-Veg",
+      "menu_price": 250,
+      "id": "8691"
+    },
+    {
+      "menu_id": 5,
+      "restaurant_id": 103,
+      "menu_name": "Paneer Tikka",
+      "menu_image": "http://localhost:3000/images/paneer_Tikka.jpeg",
+      "menu_type": "Vegetarian",
+      "menu_price": 200,
+      "id": "9f69"
+    },
+    {
+      "menu_id": 6,
+      "restaurant_id": 103,
+      "menu_name": "Mutton Curry",
+      "menu_image": "http://localhost:3000/images/Mutton Curry.jpeg",
+      "menu_type": "Non-Veg",
+      "menu_price": 320,
+      "id": "0308"
+    },
+    {
+      "menu_id": 7,
+      "restaurant_id": 104,
+      "menu_name": "Veg Biryani",
+      "menu_image": "http://localhost:3000/images/Veg_Biryani.jpeg",
+      "menu_type": "Vegetarian",
+      "menu_price": 180,
+      "id": "1f3f"
+    },
+    {
+      "menu_id": 8,
+      "restaurant_id": 104,
+      "menu_name": "Chicken Curry",
+      "menu_image": "http://localhost:3000/images/Chicken_Curry.jpg",
+      "menu_type": "Non-Veg",
+      "menu_price": 280,
+      "id": "61b8"
+    }
+    
+  ]
+}
+

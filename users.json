@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "d930",
+      "name": "Vijay",
+      "email": "vijay@gmail.com",
+      "phone": "09405110549",
+      "password": "12"
+    },
+    {
+      "id": "bc15",
+      "name": "sushant",
+      "email": "sushant@12gmail.com",
+      "phone": "09405110549",
+      "password": "123"
+    },
+    {
+      "id": "f4b2",
+      "name": "Akshay",
+      "email": "akshay@gmail.com",
+      "phone": "09405110549",
+      "password": "1234"
+    }
+  ]
+}

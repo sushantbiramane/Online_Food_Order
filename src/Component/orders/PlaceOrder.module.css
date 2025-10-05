@@ -1,0 +1,135 @@
+/* ===== General Container ===== */
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Panel Heading ===== */
+.panel-heading h3 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* ===== Form Groups ===== */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  border-color: #ff7e5f;
+  box-shadow: 0 0 8px rgba(255, 126, 95, 0.3);
+  outline: none;
+}
+
+/* ===== Order Items Card ===== */
+.orderItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff6f4;
+  padding: 15px 20px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.orderItem:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.orderItem img {
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #ff7e5f;
+}
+
+.orderItem h4 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.orderItem p {
+  margin: 4px 0 0;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ff7e5f;
+}
+
+/* ===== Total Price ===== */
+.row h2 {
+  text-align: right;
+  font-size: 26px;
+  color: #ff7e5f;
+  font-weight: 700;
+  margin-top: 25px;
+}
+
+/* ===== Checkout Button ===== */
+.btn-success {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  border: none;
+  border-radius: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.4s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-success:hover {
+  background: linear-gradient(90deg, #feb47b, #ff7e5f);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 126, 95, 0.3);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .orderItem {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .orderItem img {
+    margin-bottom: 12px;
+  }
+
+  .row h2 {
+    text-align: center;
+  }
+}
